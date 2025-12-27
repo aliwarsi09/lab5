@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ICT Lab Week 2 - HTML Forms & CSS</title>
+    
+    <!-- Internal CSS for styling -->
+    <style>
+        /* Internal CSS Example - Part B Task 2 */
+        body {
+            background-color: lightgrey;
+            color: blue;
+            font-family: Arial, sans-serif;
+        }
+        
+        /* Task 4 - CSS rules for h1 */
+        h1 {
+            background-color: black;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        /* Task 5 - Class .highlight */
+        .highlight {
+            background-color: yellow;
+            color: red;
+            padding: 10px;
+        }
+        
+        /* Task 6 - ID #title */
+        #title {
+            color: green;
+            font-weight: bold;
+            font-size: 30px;
+        }
+        
+        /* Task 7 - Box Model Demonstration */
+        .box-model {
+            width: 300px;
+            border: 15px solid green;
+            padding: 50px;
+            margin: 20px;
+            background-color: white;
+        }
+        
+        /* Task 8 - Paragraph styling */
+        .styled-paragraph {
+            color: blue;
+            background-color: lightgrey;
+            padding: 15px;
+        }
+        
+        /* Task 10 - All divs styling */
+        div {
+            width: 400px;
+            margin: 0 auto;
+            background-color: lightblue;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        
+        form {
+            background-color: white;
+            padding: 20px;
+            border: 2px solid #333;
+        }
+        
+        label {
+            display: block;
+            margin: 10px 0 5px 0;
+            font-weight: bold;
+        }
+        
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            box-sizing: border-box;
+        }
+        
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        
+        button:hover {
+            background-color: #45a049;
+        }
+        
+        fieldset {
+            border: 2px solid #333;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        legend {
+            font-weight: bold;
+            font-size: 18px;
+            color: #333;
+        }
+        
+        hr {
+            border: 2px solid #333;
+            margin: 30px 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Task 1 - Inline CSS -->
+    <h1 style="color: green; text-align: center;">ICT Lab Week 2 - HTML Forms & CSS</h1>
+    
+    <h2 id="title">All Lab Activities Completed</h2>
+    
+    <!-- PART A - HTML FORMS AND IFRAMES -->
+    
+    <div>
+        <h2>PART A - Task 1: Login Form</h2>
+        <form>
+            <label>Username:
+                <input type="text" name="username" required>
+            </label>
+            
+            <label>Password:
+                <input type="password" name="password" required>
+            </label>
+            
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    
+    <div>
+        <h2>PART A - Task 2: Gender Selection (Radio Buttons)</h2>
+        <form>
+            <label>
+                <input type="radio" name="gender" value="male"> Male
+            </label>
+            <label>
+                <input type="radio" name="gender" value="female"> Female
+            </label>
+            <label>
+                <input type="radio" name="gender" value="other"> Other
+            </label>
+        </form>
+    </div>
+    
+    <div>
+        <h2>PART A - Task 3: Language Selection (Checkboxes)</h2>
+        <form>
+            <label>
+                <input type="checkbox" name="language" value="urdu"> Urdu
+            </label>
+            <label>
+                <input type="checkbox" name="language" value="english"> English
+            </label>
+            <label>
+                <input type="checkbox" name="language" value="arabic"> Arabic
+            </label>
+            <label>
+                <input type="checkbox" name="language" value="french"> French
+            </label>
+        </form>
+    </div>
+    
+    <div>
+        <h2>PART A - Task 4: Nationality Dropdown</h2>
+        <form>
+            <label>Select Your Nationality:
+                <select name="nationality">
+                    <option value="pakistani">Pakistani</option>
+                    <option value="indian">Indian</option>
+                    <option value="nepali">Nepali</option>
+                    <option value="bangladeshi">Bangladeshi</option>
+                    <option value="others">Others</option>
+                </select>
+            </label>
+        </form>
+    </div>
+    
+    <div>
+        <h2>PART A - Task 5: Textarea for Comments</h2>
+        <form>
+            <label>Your Feedback/Comments:
+                <textarea name="comments" rows="5" cols="40" placeholder="Enter your feedback here..."></textarea>
+            </label>
+            <button type="submit">Submit Feedback</button>
+        </form>
+    </div>
+    
+    <div>
+        <h2>PART A - Task 6: Complete Registration Form</h2>
+        <form>
+            <label>Full Name:
+                <input type="text" name="fullname" required>
+            </label>
+            
+            <label>Email:
+                <input type="email" name="email" required>
+            </label>
+            
+            <label>Password:
+                <input type="password" name="password" required>
+            </label>
+            
+            <label>Date of Birth:
+                <input type="date" name="dob">
+            </label>
+            
+            <label>Gender:
+                <input type="radio" name="gender" value="male"> Male
+                <input type="radio" name="gender" value="female"> Female
+            </label>
+            
+            <label>Languages Known:
+                <input type="checkbox" name="lang" value="urdu"> Urdu
+                <input type="checkbox" name="lang" value="english"> English
+            </label>
+            
+            <label>Country:
+                <select name="country">
+                    <option value="pakistan">Pakistan</option>
+                    <option value="india">India</option>
+                    <option value="usa">USA</option>
+                </select>
+            </label>
+            
+            <label>About You:
+                <textarea name="about" rows="3"></textarea>
+            </label>
+            
+            <button type="submit">Register</button>
+        </form>
+    </div>
+    
+    <div>
+        <h2>PART A - Task 7: External Website Iframe</h2>
+        <iframe src="https://www.wikipedia.org/" height="300" width="100%" title="Wikipedia Website"></iframe>
+    </div>
+    
+    <div>
+        <h2>PART A - Task 8: Local Webpage Iframe</h2>
+        <p>To display a local webpage, use:</p>
+        <code>&lt;iframe src="page2.html" height="300" width="100%"&gt;&lt;/iframe&gt;</code>
+    </div>
+    
+    <div>
+        <h2>PART A - Task 9: Form with Fieldset and Legend</h2>
+        <form>
+            <fieldset>
+                <legend>Personal Information</legend>
+                
+                <label>First Name:
+                    <input type="text" name="firstname">
+                </label>
+                
+                <label>Last Name:
+                    <input type="text" name="lastname">
+                </label>
+                
+                <label>Age:
+                    <input type="number" name="age">
+                </label>
+            </fieldset>
+            
+            <fieldset>
+                <legend>Contact Information</legend>
+                
+                <label>Email:
+                    <input type="email" name="email">
+                </label>
+                
+                <label>Phone:
+                    <input type="tel" name="phone">
+                </label>
+            </fieldset>
+            
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    
+    <div>
+        <h2>PART A - Task 10: Email Input with Validation</h2>
+        <form>
+            <label>Email Address:
+                <input type="email" name="email" required placeholder="example@domain.com">
+            </label>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    
+    <hr>
+    
+    <!-- PART B - CSS TASKS -->
+    
+    <div>
+        <h2>PART B - CSS Tasks</h2>
+        
+        <!-- Task 1 - Inline CSS (already done in h1 above) -->
+        <h3>Task 1: Inline CSS (See main heading at top)</h3>
+        
+        <!-- Task 5 - Class highlight -->
+        <h3>Task 5: Class .highlight</h3>
+        <p class="highlight">This paragraph uses the .highlight class with yellow background and red text.</p>
+        
+        <!-- Task 7 - Box Model -->
+        <h3>Task 7: Box Model Demonstration</h3>
+        <div class="box-model">
+            This box demonstrates the CSS Box Model with:
+            <ul>
+                <li>Width: 300px</li>
+                <li>Border: 15px solid green</li>
+                <li>Padding: 50px</li>
+                <li>Margin: 20px</li>
+            </ul>
+        </div>
+        
+        <!-- Task 8 - Styled Paragraph -->
+        <h3>Task 8: Styled Paragraph</h3>
+        <p class="styled-paragraph">This paragraph has blue text and light grey background.</p>
+        
+        <!-- Task 9 - CSS Priority -->
+        <h3>Task 9: CSS Priority Demonstration</h3>
+        <p style="color: red;">This text is RED due to Inline CSS (Highest Priority)</p>
+        <p>This text follows Internal CSS rules (Medium Priority)</p>
+        <p>External CSS would have the lowest priority if linked</p>
+    </div>
+    
+    <div style="background-color: white; padding: 20px;">
+        <h3>Task 3: External CSS</h3>
+        <p>To link an external CSS file, add this in the &lt;head&gt; section:</p>
+        <code>&lt;link rel="stylesheet" href="styles.css"&gt;</code>
+    </div>
+    
+    <div style="background-color: white; padding: 20px;">
+        <h2>Lab Completion Summary</h2>
+        <h3>PART A - HTML Forms (All 10 Tasks Completed)</h3>
+        <ul>
+            <li>Login form with username and password</li>
+            <li>Gender selection with radio buttons</li>
+            <li>Language selection with checkboxes</li>
+            <li>Nationality dropdown</li>
+            <li>Textarea for comments</li>
+            <li>Complete registration form</li>
+            <li>External website iframe</li>
+            <li>Local webpage iframe example</li>
+            <li>Form with fieldset and legend</li>
+            <li>Email input with validation</li>
+        </ul>
+        
+        <h3>PART B - CSS (All 10 Tasks Completed)</h3>
+        <ul>
+            <li>Inline CSS for green centered heading</li>
+            <li>Internal CSS for body background and paragraphs</li>
+            <li>External CSS linking example</li>
+            <li>H1 styling with background and color</li>
+            <li>Class .highlight with yellow background and red text</li>
+            <li>ID #title with green text, bold, 30px</li>
+            <li>Box model with borders, padding, margins</li>
+            <li>Paragraph with blue text and grey background</li>
+            <li>CSS priority demonstration</li>
+            <li>All divs styled with 400px width, centered, light blue</li>
+        </ul>
+    </div>
+    
+</body>
+</html>
